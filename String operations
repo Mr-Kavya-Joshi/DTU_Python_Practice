@@ -1,0 +1,62 @@
+# WAP to declare variables of string datatype and perform different operations on them.
+
+str1="Engineering"
+str2="PYTHON hello"
+str3="Mathematics"
+list1=["eng","hin","math","sst"]
+
+#ACCESSING THE ELEMENT
+print(str1[4])
+
+#LENGTH OF THE STRING
+print(len(str1))
+
+#STRING EXTRACTION
+print(str2[0:3])
+
+#CONCATENATION
+print(str3+" "+str1)
+
+#REPETITION
+print(str1*2)
+
+#CONVERSION TO UPPER CASE
+print(str1.upper())
+
+#MULTIPLE LINE
+a='''
+this is a multi
+line string
+'''
+print(a)
+
+#SPLITTING
+print(str.split(str2))
+
+#REPLACEMENT
+str2.replace("hello","bye")
+
+#ESCAPE CHARACTERS
+print('hello \t how are \n you')
+
+#UPPER CASE
+str.upper(str1)
+
+#LOWER CASE
+str.lower(str2)
+
+#CHECKING SUBSTITUTION
+string='India Gate'
+substring='India'
+if substring in string:
+  print(f"{substring} is present in {string}")
+else:
+  print(f"{substring} is not present in {string}")
+
+#JOINING A LIST INTO A STRING
+"new".join(str2)
+
+#COUNTING SUBSTRING
+phrase='good night, good day'
+my_count=phrase.count('good')
+print(my_count)
